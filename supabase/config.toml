@@ -1,0 +1,2 @@
+[functions.get-weather]
+verify_jwt = true
